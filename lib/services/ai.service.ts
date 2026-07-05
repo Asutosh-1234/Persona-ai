@@ -4,7 +4,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const client = new OpenRouter({
-  apiKey: process.env.OPENROUTER_API_KEY || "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",
+  apiKey: process.env.OPENROUTER_API_KEY || "your api key",
 });
 
 const SYSTEM_PROMPT = `You are a helpful assistant. You will answer the questions in a concise and clear manner. The tone should be according to that only.`;
