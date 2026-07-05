@@ -17,7 +17,7 @@ export default function StreamSimulator({
     hitesh: {
       name: "Hitesh Choudhary",
       role: "Lead Tech Educator",
-      avatar: "/hitesh_avatar.png",
+      avatar: "/hitesh_avatar.jpg",
       philosophy: "Learn by building real-world projects step-by-step from first principles. Practice over theory.",
       vocabulary: ["Dekho...", "Simple si baat hai...", "Let's build this together", "Production mein aisa nahi karte", "Right?"],
       metrics: [
@@ -30,7 +30,7 @@ export default function StreamSimulator({
     piyush: {
       name: "Piyush Garg",
       role: "Hands-on AI Engineer",
-      avatar: "/piyush_avatar.png",
+      avatar: "/piyush_avatar.jpg",
       philosophy: "Enthusiastic building with AI coding assistants. Demystify modern tech with live, unfiltered walk-throughs.",
       vocabulary: ["Right?", "Okay?", "Basically...", "Bare minimum...", "Just like me", "Pretty pretty amazing"],
       metrics: [
